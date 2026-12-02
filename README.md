@@ -1,4 +1,4 @@
-#Pagina Web de Salud Mental
+## Pagina Web de Salud Mental
 
 ##Descripción
 Este proyecto consiste en una página web informativa sobre la salud mental y física. Su objetivo es compartir información, consejos y recursos para cuidar el bienestar de las personas.
